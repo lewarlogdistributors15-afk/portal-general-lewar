@@ -11,12 +11,17 @@
   <style>
     * { box-sizing: border-box; }
     html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #082f5b; }
-    body { height: 100dvh; }
-    iframe { display: block; width: 100%; height: 100%; border: 0; }
+    body { height: 100dvh; display: flex; flex-direction: column; }
+    .finance-bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:3.5rem; padding:.5rem 1rem; color:#fff; font:600 1rem/1.4 system-ui,sans-serif; }
+    .finance-bar a { color:#fff; border:1px solid #8eb0d1; border-radius:.4rem; padding:.45rem .8rem; text-decoration:none; white-space:nowrap; font-size:.9rem; }
+    .finance-bar a:hover { background:#164877; }
+    .finance-bar a:focus-visible { outline:3px solid #65d0ff; outline-offset:3px; }
+    iframe { display: block; width: 100%; flex:1; min-height:0; border: 0; }
     .no-script { position: fixed; inset: 0; z-index: 1; display: grid; place-items: center; margin: 0; padding: 1.5rem; background: #082f5b; color: #fff; text-align: center; font: 1rem/1.5 system-ui, sans-serif; }
   </style>
 </head>
 <body>
+  <nav class="finance-bar" aria-label="Acceso de Finanzas"><span>LEWAR · Finanzas</span><a href="./cambiar-pin.html" target="_top">Cambiar mi PIN</a></nav>
   <iframe title="Lewar Control de cobros" src="https://finanzas.lewardistributors.com/" allow="clipboard-write; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
   <noscript><p class="no-script">Activa JavaScript en tu navegador para utilizar Finanzas y Control de cobros de Lewar.</p></noscript>
 </body>
